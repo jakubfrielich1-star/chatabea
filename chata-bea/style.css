@@ -1,0 +1,324 @@
+/* =========================================================
+   Chata Bea – štýly
+   Farby: smrekovo-jazerná tmavá, teplé drevo, jantárová žiara krbu
+   Písmo: DM Serif Display (nadpisy) + Manrope (text)
+   ========================================================= */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fbf9f5,#0e1b1c);
+  --tint:light-dark(#f1ece3,#132324);
+  --card:light-dark(#ffffff,#182b2c);
+  --ink:light-dark(#182425,#eef1ec);
+  --muted:light-dark(#5d6966,#a7b5b1);
+  --line:light-dark(#e6dfd3,#263c3d);
+  --deep:#0f2a2b;
+  --deep2:#0a1f20;
+  --wood:#b97a3f;
+  --amber:#eba340;
+  --amber-ink:#2a1a06;
+  --r:18px;
+  --shadow:0 18px 40px -18px rgb(10 30 30 / .35);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance;margin:0 0 .45em}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:24px}
+h2 em,.logo em{font-style:italic;color:var(--wood)}
+p{max-width:64ch;margin:0 0 1em}
+a{color:inherit}
+img{max-width:100%}
+.wrap{width:100%;max-width:1220px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}
+.tint{background:var(--tint)}
+.deep{background:var(--deep);color:#eef1ec}
+.deep .muted{color:#a9c1bc}
+.deep h2 em{color:var(--amber)}
+.muted{color:var(--muted)}
+.small{font-size:14.5px}
+.head{max-width:720px;margin-bottom:40px}
+.kicker{font-weight:600;font-size:15px;color:var(--amber);margin:0 0 10px}
+.kicker.dark{color:var(--wood)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+
+/* ---------- tlačidlá ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;border:0;
+  background:var(--amber);color:var(--amber-ink);font:700 16px Manrope,sans-serif;text-decoration:none;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--amber)}
+.btn.small{min-height:44px;padding:0 20px;font-size:15px}
+.btn.ghost{background:rgb(255 255 255 / .12);color:#fff;box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .6);backdrop-filter:blur(6px)}
+.btn.dark-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.wide{width:100%}
+
+/* ---------- navigácia ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background .3s,box-shadow .3s}
+.nav.solid{background:rgb(10 31 32 / .92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgb(255 255 255 / .08)}
+.nav-in{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{font:400 26px "DM Serif Display",serif;text-decoration:none;margin-right:auto}
+.nav .logo em{color:var(--amber)}
+.links{display:flex;gap:2px}
+.links a{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;opacity:.88}
+.links a:hover,.links a.on{background:rgb(255 255 255 / .12);opacity:1}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(100svh,920px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--deep2);overflow:hidden}
+.hero-art,.hero-photo,.hero-shade{position:absolute;inset:0;width:100%;height:100%}
+.hero-photo{object-fit:cover;animation:zoom 18s ease-out both}
+.hero-photo[hidden]{display:none}
+.hero-shade{background:linear-gradient(90deg,rgb(8 24 25 / .78) 0%,rgb(8 24 25 / .35) 45%,transparent 70%),linear-gradient(180deg,rgb(8 24 25 / .55) 0%,transparent 30%,rgb(8 24 25 / .2) 60%,rgb(8 24 25 / .9) 100%)}
+.hero h1,.lead,.kicker{text-shadow:0 2px 18px rgb(0 0 0 / .35)}
+.hero-in{position:relative;padding-top:140px;padding-bottom:36px}
+.hero h1{font-size:clamp(64px,11vw,148px);line-height:.92;margin:0 0 .15em;letter-spacing:-.01em}
+.lead{font-size:clamp(18px,2.1vw,22px);max-width:34ch;color:#e6efec}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.strip{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.6fr);margin-bottom:clamp(24px,4vw,48px);
+  background:rgb(255 255 255 / .1);backdrop-filter:blur(14px);border:1px solid rgb(255 255 255 / .18);border-radius:var(--r);overflow:hidden}
+.strip div{padding:18px 20px;border-right:1px solid rgb(255 255 255 / .14)}
+.strip div:last-child{border:0}
+.strip b{display:block;white-space:nowrap;font:400 32px "DM Serif Display",serif;line-height:1.1}
+.strip span{font-size:14px;color:#d3e1dd}
+.strip .score{background:var(--amber);color:var(--amber-ink)}
+.strip .score span{color:var(--amber-ink)}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+
+/* ---------- fotky (spoločné) ---------- */
+.ph{position:relative;border-radius:var(--r);overflow:hidden;
+  background:linear-gradient(135deg,#2c5b58,#0f2a2b 70%)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+
+/* ---------- o chate ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,90px);align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0}
+.pills li{padding:8px 14px;border-radius:999px;background:var(--tint);font-size:14.5px;font-weight:600}
+.collage{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:420px;margin-left:auto}
+.collage .ph{aspect-ratio:3/2}
+.collage .c1{grid-column:1/-1}
+.collage .ph{box-shadow:var(--shadow)}
+.badge{position:absolute;left:-18px;bottom:28px;background:var(--card);color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);font-size:14px}
+.badge b{display:block;font:400 34px "DM Serif Display",serif;color:var(--wood);line-height:1}
+
+/* ---------- izby ---------- */
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px;margin:0 auto}
+.room{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:transform .3s}
+.room:hover{transform:translateY(-4px)}
+.room:hover img{transform:scale(1.05)}
+.room .ph{aspect-ratio:4/3;border-radius:0}
+.room-b{padding:22px 24px 26px}
+.room-b p{margin:0;color:var(--muted)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--wood);margin-bottom:6px}
+
+/* ---------- vybavenie ---------- */
+.amen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgb(255 255 255 / .1);border-radius:var(--r);overflow:hidden}
+.am{background:var(--deep);padding:28px 24px}
+.am svg{width:34px;height:34px;stroke:var(--amber);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.am h3{font-size:22px;margin-bottom:10px}
+.am ul{list-style:none;margin:0;padding:0;color:#c3d3cf;font-size:15px}
+.am li{padding:3px 0}
+
+/* ---------- hodnotenia ---------- */
+.reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px 64px;align-items:center}
+.big-score{display:flex;align-items:center;gap:22px}
+.big-score .num{flex:none;white-space:nowrap;font:400 clamp(84px,10vw,124px) "DM Serif Display",serif;line-height:.9;color:var(--wood)}
+.big-score b{display:block;font-size:22px}
+.big-score span.muted{font-size:15px}
+.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 36px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:15px}
+.bar b{font-weight:700}
+.bar i{grid-column:1/-1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i::before{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--wood),var(--amber));border-radius:9px}
+.rev-note{grid-column:1/-1;margin:8px 0 0}
+
+/* ---------- galéria ---------- */
+.row-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;max-width:none}
+.row-head h2{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer}
+.chips button.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.grid .ph{aspect-ratio:4/3}
+.grid .ph{cursor:zoom-in;border:0;padding:0}
+.grid .ph:hover img{transform:scale(1.06)}
+
+.more{display:flex;justify-content:center;margin-top:26px}
+.more .btn{background:var(--deep);color:#fff}
+
+/* ---------- lightbox ---------- */
+.lb{border:0;padding:0;margin:0;inset:0;width:100vw;height:100vh;max-width:none;max-height:none;background:#061213;color:#fff}
+.lb::backdrop{background:#061213}
+.lb[open]{display:flex;align-items:center;justify-content:center}
+.lb img{width:auto;height:auto;max-width:94vw;max-height:90vh;object-fit:contain;border-radius:10px;display:block}
+
+.lb button{position:fixed;z-index:2;width:54px;height:54px;border-radius:50%;border:0;background:rgb(255 255 255 / .14);color:#fff;font-size:30px;cursor:pointer}
+.lb button:hover{background:rgb(255 255 255 / .28)}
+.lb-x{top:18px;right:18px}
+.lb-n{top:50%;transform:translateY(-50%)}
+.lb-n.prev{left:18px}.lb-n.next{right:18px}
+
+/* ---------- cenník ---------- */
+.price{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,80px);align-items:start}
+.rates{display:grid;gap:10px;margin:28px 0 36px}
+.rate{display:grid;grid-template-columns:1fr auto;gap:0 16px;align-items:center;padding:18px 22px;border-radius:14px;background:var(--tint)}
+.rate span{font-weight:700}
+.rate small{grid-row:2;color:var(--muted);font-size:14px}
+.rate b{flex:none;grid-row:1/3;grid-column:2;font:400 28px "DM Serif Display",serif;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin-bottom:18px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td.r{text-align:right;white-space:nowrap;font-weight:600}
+.calc{position:sticky;top:96px;background:var(--deep);color:#fff;border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.calc label{display:block;font-weight:600;font-size:14.5px;color:#c3d3cf}
+.two-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.step{display:flex;align-items:center;justify-content:space-between;margin-top:6px;border-radius:14px;background:rgb(255 255 255 / .08)}
+.step button{width:46px;height:46px;border:0;background:none;color:#fff;font-size:22px;cursor:pointer;border-radius:12px}
+.step button:hover{background:rgb(255 255 255 / .1)}
+.step output{font:400 26px "DM Serif Display",serif;color:#fff}
+.seg{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:14px;background:rgb(255 255 255 / .08);margin-bottom:12px}
+.seg button{min-height:44px;border:0;border-radius:10px;background:none;color:#c3d3cf;font:600 15px Manrope,sans-serif;cursor:pointer}
+.seg button.on{background:#fff;color:var(--deep)}
+.chk{display:flex!important;gap:10px;align-items:center;min-height:36px;color:#e6efec!important;font-weight:500!important;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--amber)}
+.sum{margin:18px 0;padding-top:18px;border-top:1px solid rgb(255 255 255 / .14)}
+.sum span{font-size:14px;color:#c3d3cf}
+.sum strong{display:block;font:400 clamp(44px,5vw,58px) "DM Serif Display",serif;color:var(--amber);line-height:1.1}
+.sum ul{list-style:none;padding:0;margin:8px 0 0;font-size:14px;color:#c3d3cf}
+.nights-l{margin-bottom:16px}
+.sum .tax{display:block;margin-top:6px;font-size:13.5px;color:#a9c1bc}
+.sum li{display:flex;justify-content:space-between;padding:2px 0}
+
+/* ---------- okolie ---------- */
+.around-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:stretch}
+.around{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.around li{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:14px;background:rgb(255 255 255 / .06);border:1px solid rgb(255 255 255 / .08)}
+.around b{flex:none;color:var(--amber);white-space:nowrap}
+.around span{min-width:0}
+.ph.tall{min-height:420px}
+
+/* ---------- kontakt ---------- */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.person{display:flex;align-items:center;gap:14px;margin:24px 0}
+.person b,.person span{display:block}
+.avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:#fff;font:400 22px "DM Serif Display",serif}
+.cline{color:var(--muted);font-size:14.5px}
+.cline a{color:var(--ink);font-size:19px;font-weight:700;text-decoration:none}
+.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);box-shadow:var(--shadow)}
+.form label{display:block;font-weight:600;font-size:14.5px;margin-bottom:14px}
+.form .two-in{margin:0}
+.form input,.form textarea{display:block;width:100%;margin-top:6px;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font:16px Manrope,sans-serif}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus,.form textarea:focus{outline:2px solid var(--amber);border-color:transparent}
+
+
+/* ---------- vírivka ---------- */
+.spa{background:linear-gradient(180deg,var(--bg),var(--tint))}
+.spa-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,90px);align-items:center}
+.spa-photos{position:relative;padding:0 12% 18% 0;max-width:440px;width:100%;justify-self:center}
+.spa-photos .s1{aspect-ratio:3/2;box-shadow:var(--shadow)}
+.spa-photos .s2{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:3/2;border:6px solid var(--bg);box-shadow:var(--shadow)}
+
+/* ---------- okolie: mozaika ---------- */
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr 1fr;gap:10px;min-height:400px;max-width:420px;width:100%;justify-self:center}
+.mosaic .m1{grid-column:1/-1}
+.mosaic .m4{grid-column:1/-1}
+.mosaic .ph{box-shadow:0 14px 30px -16px rgb(0 0 0 / .6)}
+
+/* ---------- hostia ---------- */
+.guests{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.guests .ph{aspect-ratio:3/2}
+
+/* popisky na fotkách vždy čitateľné */
+.ph img{z-index:0}
+
+
+/* ---------- rezervácia ---------- */
+.booking{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:start}
+.cal-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow)}
+.cal-top{position:absolute;left:14px;right:14px;top:16px;display:flex;justify-content:space-between;pointer-events:none}
+.cal-nav{pointer-events:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.cal-nav:disabled{opacity:.3;cursor:default}
+.cal-months{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+.month h4{margin:8px 0 14px;text-align:center;font:400 22px "DM Serif Display",serif}
+.dow,.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.dow span{text-align:center;font-size:12.5px;font-weight:700;color:var(--muted);padding-bottom:6px}
+.cd{aspect-ratio:1;min-height:36px;border:0;border-radius:10px;background:light-dark(#eef4ef,#1d3534);color:var(--ink);font:600 14.5px Manrope,sans-serif;cursor:pointer;position:relative}
+.cd:hover:not(:disabled){background:var(--amber);color:var(--amber-ink)}
+.cd.empty{background:none}
+.cd.past{background:none;color:var(--muted);opacity:.45;cursor:default}
+.cd.busy{background:light-dark(#efe7e4,#2a2626);color:light-dark(#a08b85,#7f7270);text-decoration:line-through;cursor:default}
+.cd.busy:not(:disabled){cursor:pointer;text-decoration:none}
+.cd.in{background:light-dark(#f6dcae,#5a4220);color:var(--ink);border-radius:4px}
+.cd.start,.cd.end{background:var(--amber)!important;color:var(--amber-ink)!important;text-decoration:none}
+.cal-legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px;font-size:13.5px;color:var(--muted)}
+.lg{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.lg.free{background:light-dark(#eef4ef,#1d3534)}.lg.busy{background:light-dark(#efe7e4,#2a2626)}.lg.sel{background:var(--amber)}
+.cal-note{min-height:1.4em;margin:10px 0 0;font-size:14.5px;font-weight:600;color:var(--wood)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px;padding:14px;border-radius:14px;background:var(--tint)}
+.pick span{display:block;font-size:12.5px;color:var(--muted)}
+.pick b{font-size:15px}
+.form select{display:block;width:100%;margin-top:6px;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Manrope,sans-serif}
+.chk-light{display:flex!important;gap:10px;align-items:center;font-weight:500!important}
+.chk-light input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--wood);flex:none}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-msg{margin:12px 0 0;font-weight:600;font-size:15px}
+.form-msg.err{color:#c0392b}.form-msg.ok{color:#2e8b57}
+.done h3{color:var(--wood)}
+.contact-strip{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.contact-strip .person{margin:0}
+.contact-strip .cline{margin:0}
+
+/* ---------- pätička ---------- */
+.foot{background:var(--deep2);color:#a9c1bc;padding:36px 0;font-size:14.5px}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px}
+.foot .logo{color:#fff;font-size:22px;margin:0}
+.foot .logo em{color:var(--amber)}
+.foot-in>a:last-child{margin-left:auto}
+.mobile-book{display:none}
+
+/* ---------- animácia pri scrollovaní ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responzivita ---------- */
+@media (max-width:1000px){
+  .booking{grid-template-columns:minmax(0,1fr)}
+  .spa-in{grid-template-columns:minmax(0,1fr)}
+  .links{display:none}
+  .amen{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reviews,.price,.around-wrap,.contact,.about{grid-template-columns:minmax(0,1fr)}
+  .calc{position:static}
+  .strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .strip .score{grid-column:1/-1;border-top:1px solid rgb(255 255 255 / .14)}
+}
+@media (max-width:700px){
+  .rooms{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .bars,.around{grid-template-columns:minmax(0,1fr)}
+  .badge{left:10px;bottom:10px}
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip div:nth-child(2){border-right:0}
+  .strip div:nth-child(-n+2){border-bottom:1px solid rgb(255 255 255 / .14)}
+  .nav .btn.small{display:none}
+  .mobile-book{display:flex;opacity:0;pointer-events:none;transition:opacity .3s;position:fixed;left:16px;right:16px;bottom:14px;z-index:25;box-shadow:0 10px 30px -8px rgb(0 0 0 / .5)}
+  .scrolled .mobile-book{opacity:1;pointer-events:auto}
+  .foot{padding-bottom:90px}
+  .foot-in>a:last-child{margin-left:0}
+  .mosaic{min-height:340px}
+  .lb-n{top:auto;bottom:18px;transform:none}
+  .lb img{max-width:100vw;border-radius:0}
+}
+@media (max-width:440px){
+  .pick{grid-template-columns:1fr 1fr}
+  .cal-card{padding:16px}
+  .amen{grid-template-columns:minmax(0,1fr)}
+  .two-in{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-photo{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}

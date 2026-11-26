@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chata Bea – Oravská priehrada</title>
+<meta name="description" content="Chata Bea pri Oravskej priehrade – celá chata pre 10 osôb, 4 spálne, krb, vírivka, detské ihrisko. Prístav 217, Trstená.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGÁCIA ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">Chata <em>Bea</em></a>
+    <div class="links">
+      <a href="#chata">Chata</a>
+      <a href="#izby">Izby</a>
+      <a href="#vybavenie">Vybavenie</a>
+      <a href="#virivka">Vírivka</a>
+      <a href="#galeria">Galéria</a>
+      <a href="#cennik">Cenník</a>
+      <a href="#okolie">Okolie</a>
+    </div>
+    <a class="btn small" href="#kontakt">Rezervovať</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <svg class="hero-art" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2627"/><stop offset=".6" stop-color="#36706c"/><stop offset="1" stop-color="#efb878"/></linearGradient>
+      <linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b9893"/><stop offset="1" stop-color="#143c3d"/></linearGradient>
+      <g id="tr"><path d="M0 0L-26 52H-12L-34 98H-14L-40 150H40L14 98H34L12 52H26Z" fill="#0d3a33"/><path d="M0 0L26 52H12L34 98H14L40 150H0Z" fill="#082a25"/></g>
+    </defs>
+    <rect width="1440" height="800" fill="url(#sky)"/>
+    <circle cx="1080" cy="430" r="54" fill="#ffe3b3" opacity=".85"/>
+    <path d="M0 500L180 380L300 450L470 330L640 460L780 390L960 470L1130 360L1300 440L1440 400V580H0Z" fill="#3e6f73" opacity=".7"/>
+    <path d="M0 540L140 480L320 530L520 450L700 530L900 470L1100 535L1290 480L1440 520V600H0Z" fill="#24545a"/>
+    <rect y="580" width="1440" height="220" fill="url(#lk)"/>
+    <path d="M0 650Q300 610 640 660T1440 640V800H0Z" fill="#0f3a2f"/>
+    <g transform="translate(110 560)"><use href="#tr"/></g><g transform="translate(200 590) scale(1.2)"><use href="#tr"/></g>
+    <g transform="translate(1280 560)"><use href="#tr"/></g><g transform="translate(1370 600) scale(1.3)"><use href="#tr"/></g>
+    <g transform="translate(860 520)">
+      <rect x="10" y="90" width="200" height="90" fill="#8a5a33"/>
+      <path d="M-20 98L110-10 240 98Z" fill="#2b1d14"/><path d="M40 92L110 34 180 92Z" fill="#a46c3d"/>
+      <rect x="96" y="50" width="28" height="30" fill="#ffc86b"/><rect x="30" y="118" width="40" height="34" fill="#ffc86b"/>
+      <rect x="150" y="118" width="40" height="34" fill="#ffc86b"/><rect x="92" y="126" width="36" height="54" fill="#3b2617"/>
+    </g>
+  </svg>
+  <img class="hero-photo" id="heroPhoto" src="img/chata-hlavna.webp" alt="Chata Bea pri Oravskej priehrade">
+  <div class="hero-shade"></div>
+
+  <div class="wrap hero-in">
+    <p class="kicker">Prístav · Oravská priehrada</p>
+    <h1>Chata Bea</h1>
+    <p class="lead">Celá chata pre vašu rodinu alebo partiu. Les za plotom, priehrada za rohom, večer krb a vírivka.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#kontakt">Overiť voľný termín</a>
+      <a class="btn ghost" href="#galeria">Pozrieť fotky</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="strip">
+      <div><b>10</b><span>lôžok</span></div>
+      <div><b>4</b><span>spálne</span></div>
+      <div><b>2</b><span>kúpeľne</span></div>
+      <div><b>100 m²</b><span>pre vás</span></div>
+      <div class="score"><b>9,5</b><span>Výnimočné · 50 hodnotení</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ O CHATE ============ -->
+<section class="band" id="chata">
+  <div class="wrap about">
+    <div class="about-txt">
+      <p class="kicker dark">Vitajte u nás</p>
+      <h2>Celá chata len pre vás, <em>žiadni cudzí susedia</em></h2>
+      <p>Chata Bea stojí v pokojnej chatovej osade Prístav pri Trstenej, hneď pri lese a necelý kilometer od vyhliadkových plavieb po Oravskej priehrade. Prenajímame ju vždy celú, jednej skupine.</p>
+      <p>Najlepšie sa u nás cítia rodiny s deťmi a pokojné partie. Ráno káva na terase, cez deň priehrada, Roháče alebo bicykle, večer gril v altánku a debaty pri krbe.</p>
+      <ul class="pills">
+        <li>Reštaurácia 100 m</li><li>Autobus 500 m</li><li>Potraviny 3 km</li><li>5 parkovacích miest</li>
+      </ul>
+      <p class="muted small">Hovoríme po slovensky, česky, poľsky, nemecky a rusky.</p>
+    </div>
+    <div class="collage">
+      <div class="ph c1" data-photo="exterier_1" data-alt="Chata Bea s altánkom"></div>
+      <div class="ph c2" data-photo="virivka_2" data-alt="Vírivka"></div>
+      <div class="ph c3" data-photo="altanok2" data-alt="Posedenie v altánku"></div>
+      <div class="badge"><b>9,7</b>za polohu</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IZBY ============ -->
+<section class="band tint" id="izby">
+  <div class="wrap">
+    <div class="head">
+      <h2>Tri podlažia, <em>štyri spálne</em></h2>
+      <p class="muted">V každej spálni je manželská posteľ, v trojlôžkových izbách navyše samostatné lôžko.</p>
+    </div>
+    <div class="rooms">
+      <article class="room">
+        <div class="ph" data-photo="prizemie" data-alt="Prízemie s krbom a kuchyňou"></div>
+        <div class="room-b"><span class="tag">Prízemie</span><h3>Spoločenská miestnosť a kuchyňa</h3><p>Obývačka s krbom a jedálenským kútom, plne vybavená kuchyňa s umývačkou, WC.</p></div>
+      </article>
+      <article class="room">
+        <div class="ph" data-photo="spalna_3" data-alt="Spálňa na 1. poschodí"></div>
+        <div class="room-b"><span class="tag">1. poschodie</span><h3>Dvojlôžková + trojlôžková izba</h3><p>5 lôžok, kúpeľňa so sprchou a samostatné WC.</p></div>
+      </article>
+      <article class="room">
+        <div class="ph" data-photo="spalna5" data-alt="Spálňa v podkroví"></div>
+        <div class="room-b"><span class="tag">Podkrovie</span><h3>Dvojlôžková + trojlôžková izba</h3><p>5 lôžok pod drevenými trámami, kúpeľňa so sprchou a WC.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VYBAVENIE ============ -->
+<section class="band deep" id="vybavenie">
+  <div class="wrap">
+    <div class="head">
+      <h2>Všetko, čo na dovolenke <em>potrebujete</em></h2>
+      <p class="muted">Kúrenie tepelným čerpadlom a krbom, klimatizácia, signál všetkých operátorov.</p>
+    </div>
+    <div class="amen" id="amen"></div>
+  </div>
+</section>
+
+<!-- ============ VÍRIVKA ============ -->
+<section class="band spa" id="virivka">
+  <div class="wrap spa-in">
+    <div class="spa-photos">
+      <div class="ph s1" data-photo="virivka" data-alt="Relax vo vírivke"></div>
+      <div class="ph s2" data-photo="virivka_altanok" data-alt="Vírivka pri altánku"></div>
+    </div>
+    <div class="spa-txt">
+      <p class="kicker dark">Letný bonus</p>
+      <h2>Vírivka pod <em>smrekmi</em></h2>
+      <p>Po celom dni na priehrade alebo v horách si ľahnite do teplej vody s hydromasážnymi tryskami, s výhľadom na les a pohárom v ruke. Vírivka stojí na terase hneď vedľa altánku a detského ihriska, takže deti máte stále na očiach.</p>
+      <ul class="pills">
+        <li>Hydromasážne trysky</li><li>Hneď pri altánku</li><li>Ohnisko vedľa</li>
+      </ul>
+      <p class="muted small">Dostupná v letnej sezóne za 100 € na pobyt.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HODNOTENIA ============ -->
+<section class="band" id="hodnotenia">
+  <div class="wrap reviews">
+    <div class="big-score">
+      <span class="num">9,5</span>
+      <div><b>Výnimočné</b><span class="muted">50 overených hodnotení na Megaubytovanie.sk</span></div>
+    </div>
+    <div class="bars" id="bars"></div>
+    <p class="muted small rev-note">Hostia najčastejšie chvália ochotných majiteľov, ticho pri lese, vírivku, detské ihrisko a vybavenie chaty.</p>
+  </div>
+</section>
+
+<!-- ============ GALÉRIA ============ -->
+<section class="band tint" id="galeria">
+  <div class="wrap">
+    <div class="head row-head">
+      <h2>Galéria</h2>
+      <div class="chips" id="chips" role="tablist"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn" type="button" id="more">Zobraziť všetky fotky</button></div>
+  </div>
+</section>
+
+<!-- ============ SPOKOJNÍ HOSTIA ============ -->
+<!-- Sekcia je zatiaľ skrytá (atribút hidden). Zapni ju až keď máte súhlas hostí
+     so zverejnením fotiek – stačí zmazať slovo hidden. Fotky sú v img/hostia/. -->
+<section class="band tint" id="hostia" hidden>
+  <div class="wrap">
+    <div class="head">
+      <h2>Spokojní <em>hostia</em></h2>
+      <p class="muted">Rodiny a partie, ktoré sa k nám radi vracajú. Ďakujeme!</p>
+    </div>
+    <div class="guests" id="guests"></div>
+  </div>
+</section>
+
+<!-- ============ CENNÍK ============ -->
+<section class="band" id="cennik">
+  <div class="wrap price">
+    <div>
+      <h2>Cenník</h2>
+      <p class="muted">Prenajímame celú chatu, cena je za chatu a noc bez ohľadu na počet osôb. Bez provízií sprostredkovateľov.</p>
+      <div class="rates">
+        <div class="rate"><span>Mimosezóna</span><small>1. 10. – 21. 12. · min. 2 noci</small><b>od 115 €</b></div>
+        <div class="rate"><span>Víkend pia–ne</span><small>1. 9. – 20. 12. · min. 2 noci</small><b>180 €</b></div>
+        <div class="rate"><span>Zima, Vianoce, leto</span><small>podľa termínu</small><b>na vyžiadanie</b></div>
+      </div>
+      <h3>Príplatky</h3>
+      <table>
+        <tr><td>Miestny poplatok</td><td class="r">1 € / os. / noc</td></tr>
+        <tr><td>Energie (vykurovacia sezóna)</td><td class="r">cca 50 € / pobyt</td></tr>
+        <tr><td>Vírivka (len leto)</td><td class="r">100 € / pobyt</td></tr>
+        <tr><td>Psík (malé plemená, po dohode)</td><td class="r">20 € / pobyt</td></tr>
+        <tr><td>Vratná záloha</td><td class="r">100 €</td></tr>
+      </table>
+      <p class="muted small">V cene: drevo do krbu, posteľná bielizeň, detská postieľka, parkovanie, Wi-Fi a TV. Deti do 3 rokov bez lôžka zadarmo.<br>Príchod 14:00–24:00 · Odchod 9:00–10:00</p>
+    </div>
+
+    <div class="calc">
+      <h3>Koľko zaplatíte?</h3>
+      <label class="nights-l">Počet nocí
+        <div class="step"><button type="button" data-step="nights:-1" aria-label="Menej nocí">−</button><output id="nights">3</output><button type="button" data-step="nights:1" aria-label="Viac nocí">+</button></div>
+      </label>
+      <div class="seg" id="season">
+        <button type="button" class="on" data-rate="115">Mimosezóna</button>
+        <button type="button" data-rate="180">Víkend</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="energy" checked> Vykurovacia sezóna (energie)</label>
+      <label class="chk"><input type="checkbox" id="pet"> Ideme so psíkom</label>
+      <div class="sum">
+        <span>Orientačne spolu</span>
+        <strong id="sum">—</strong>
+        <ul id="lines"></ul>
+        <small class="tax">+ miestny poplatok 1 € / osoba / noc</small>
+      </div>
+      <a class="btn wide" href="#kontakt">Vybrať termín v kalendári</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OKOLIE ============ -->
+<section class="band deep" id="okolie">
+  <div class="wrap around-wrap">
+    <div>
+      <h2>Orava <em>za dverami</em></h2>
+      <p class="muted">Leto pri vode, zima na svahu. Do 15 km máte termálne kúpaliská, cyklotrasy, turistiku, lyžovanie, bowling, tenis aj klzisko.</p>
+      <ol class="around" id="around"></ol>
+    </div>
+    <div class="mosaic">
+      <div class="ph m1" data-photo="okolie1" data-alt="Oravská priehrada a Tatry"></div>
+      <div class="ph m2" data-photo="okolie5" data-alt="Oravský hrad v zime"></div>
+      <div class="ph m3" data-photo="okolie8" data-alt="Roháče"></div>
+      <div class="ph m4" data-photo="okolie7" data-alt="Západ slnka nad priehradou"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section class="band" id="kontakt">
+  <div class="wrap">
+    <div class="head">
+      <h2>Rezervujte si <em>termín</em></h2>
+      <p class="muted">V kalendári kliknite na deň príchodu a potom na deň odchodu. Prečiarknuté dni sú obsadené. Rezerváciu vám potvrdíme e-mailom do 24 hodín.</p>
+    </div>
+
+    <div class="booking">
+      <div class="cal-card">
+        <div class="cal-top">
+          <button type="button" class="cal-nav" id="calPrev" aria-label="Predchádzajúci mesiac">‹</button>
+          <button type="button" class="cal-nav" id="calNext" aria-label="Ďalší mesiac">›</button>
+        </div>
+        <div class="cal-months" id="calMonths"></div>
+        <div class="cal-legend">
+          <span><i class="lg free"></i>Voľné</span>
+          <span><i class="lg busy"></i>Obsadené</span>
+          <span><i class="lg sel"></i>Váš termín</span>
+        </div>
+        <p class="cal-note" id="calNote" aria-live="polite"></p>
+      </div>
+
+      <form class="form" id="bookForm" novalidate>
+        <div class="pick" id="pick">
+          <div><span>Príchod</span><b id="pFrom">vyberte v kalendári</b></div>
+          <div><span>Odchod</span><b id="pTo">—</b></div>
+          <div><span>Cena za chatu</span><b id="pPrice">—</b></div>
+        </div>
+        <div class="two-in">
+          <label>Meno a priezvisko<input name="name" required autocomplete="name"></label>
+          <label>Telefón<input name="phone" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+        <label class="chk-light"><input type="checkbox" name="pet"> Prídeme so psíkom</label>
+        <label>Poznámka<textarea name="note" placeholder="Čas príchodu, otázky…"></textarea></label>
+        <label class="hp" aria-hidden="true">Web<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="chk-light"><input type="checkbox" name="consent" required> Súhlasím so spracovaním údajov na účel rezervácie.</label>
+        <button class="btn wide" type="submit" id="bookBtn">Odoslať rezerváciu</button>
+        <p class="form-msg" id="bookMsg" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="contact-strip">
+      <div class="person">
+        <div class="avatar">BF</div>
+        <div><b>Bystrík Frielich</b><span class="muted">majiteľ chaty</span></div>
+      </div>
+      <p class="cline">Telefón<br><a href="tel:+421915526696">0915 526 696</a></p>
+      <p class="cline">E-mail<br><a href="mailto:info@chatabea.sk">info@chatabea.sk</a></p>
+      <p class="cline">Adresa<br>Prístav 217, 028 01 Trstená</p>
+      <a class="btn ghost dark-ghost" href="https://www.google.com/maps?q=49.378527,19.528020" target="_blank" rel="noopener">Navigovať na chatu</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="logo" href="#top">Chata <em>Bea</em></a>
+    <span>Prístav 217, Trstená · Oravská priehrada</span>
+    <a href="https://cz.megaubytovanie.sk/chata-beja" target="_blank" rel="noopener">Nájdete nás aj na Megaubytovanie</a>
+  </div>
+</footer>
+
+<a class="mobile-book btn" href="#kontakt">Overiť termín</a>
+
+<dialog class="lb" id="lb">
+  <button class="lb-x" id="lbX" aria-label="Zavrieť">×</button>
+  <button class="lb-n prev" id="lbP" aria-label="Predchádzajúca">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-n next" id="lbN" aria-label="Ďalšia">›</button>
+</dialog>
+
+<script src="script.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>
